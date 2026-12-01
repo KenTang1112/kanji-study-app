@@ -17,6 +17,7 @@ import { CLASSES, drawCombined, buildCombined, picksKey } from './tests';
 import { testProgressService } from './services/testProgressService';
 import { userService } from './services/userService';
 import dataService from './services/dataService';
+import { loadPrivateTests, withPrivateTests } from './services/privateTestsService';
 import './App.css';
 
 function App() {
@@ -30,6 +31,7 @@ function App() {
   const [currentUser, setCurrentUser] = useState(null);
   const [needsProfileSetup, setNeedsProfileSetup] = useState(false);
   const [appReady, setAppReady] = useState(false);
+  const [privateTests, setPrivateTests] = useState([]);
 
   useEffect(() => {
     // Load shared vocab once on mount (independent of auth)
@@ -40,6 +42,7 @@ function App() {
 
     // Listen for Firebase Auth state — fires immediately on load
     const unsubscribe = userService.onAuthStateChanged(async (firebaseUser) => {
+      loadPrivateTests(firebaseUser).then(setPrivateTests);
       if (firebaseUser) {
         try {
           const profile = await userService.getUser(firebaseUser.uid);
@@ -89,7 +92,8 @@ function App() {
     testProgressService.save(currentUser, testId, state);
   };
 
-  const selectedClass = CLASSES.find((c) => c.id === selectedClassId);
+  const classes = withPrivateTests(CLASSES, privateTests);
+  const selectedClass = classes.find((c) => c.id === selectedClassId);
   const combinedCfg = selectedClass?.combined;
   const isCombined = combinedCfg && selectedTestId === combinedCfg.id;
   const combinedPicks = combinedCfg ? testProgress[picksKey(combinedCfg.id)] : null;
@@ -188,6 +192,7 @@ function App() {
             onNavigateToProfile={handleNavigateToProfile}
             currentUser={currentUser}
             progress={testProgress}
+            classes={classes}
           />
         )}
 

@@ -18,8 +18,8 @@ function classProgress(c, progress) {
   return { done, total: c.tests.length + (c.combined ? 1 : 0) };
 }
 
-export default function HubScreen({ onOpenKanji, onOpenClass, onNavigateToProfile, currentUser, progress = {} }) {
-  const upcoming = CLASSES
+export default function HubScreen({ onOpenKanji, onOpenClass, onNavigateToProfile, currentUser, progress = {}, classes = CLASSES }) {
+  const upcoming = classes
     .filter((c) => c.exam && nightsUntil(c.exam.date) >= 0)
     .sort((a, b) => nightsUntil(a.exam.date) - nightsUntil(b.exam.date))[0];
   const nights = upcoming ? nightsUntil(upcoming.exam.date) : null;
@@ -63,7 +63,7 @@ export default function HubScreen({ onOpenKanji, onOpenClass, onNavigateToProfil
 
       <p className="text-[11px] font-semibold tracking-[0.2em] uppercase text-[#5A6482] mb-3">Classes</p>
       <div className="grid grid-cols-1 md:grid-cols-2 gap-3 sm:gap-4">
-        {CLASSES.map((c) => {
+        {classes.map((c) => {
           const items = c.tests.reduce((n, t) => n + countItems(t), 0);
           const p = classProgress(c, progress);
           return (
