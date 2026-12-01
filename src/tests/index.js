@@ -7,6 +7,7 @@ import s3RetestShoshi from './society3/retest-shoshi.json';
 import s3RetestKaso from './society3/retest-kaso.json';
 import s3RetestGender from './society3/retest-gender.json';
 import pe2Practice1 from './polecon2/practice-1.json';
+import pe2Mirror2025 from './polecon2/mirror-2025.json';
 
 export const CLASSES = [
   {
@@ -38,7 +39,7 @@ export const CLASSES = [
     subtitle: 'Japan & East Asia · Sasada',
     exam: { label: 'Midterm', date: '2026-12-08' },
     accent: '#6C8EF5',
-    tests: [pe2Practice1],
+    tests: [pe2Mirror2025, pe2Practice1],
   },
 ];
 

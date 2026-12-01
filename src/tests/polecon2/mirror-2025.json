@@ -1,0 +1,572 @@
+{
+ "id": "mirror-2025",
+ "title": "2025 midterm mirror",
+ "description": "25 multiple choice + 10 blanks, one for each question on the 2025 midterm, reworded so you learn the point, not the letter. Every explanation says what the 2025 version asked.",
+ "language": "en",
+ "shuffle": true,
+ "sections": [
+  {
+   "type": "mc",
+   "title": "I. Multiple choice",
+   "instruction": "Choose the one best answer",
+   "items": [
+    {
+     "q": "Developmental state theory explains East Asia's rapid growth mainly by pointing to...",
+     "choices": [
+      "government-led industrial policy and resource allocation",
+      "market competition, deregulation and free prices",
+      "a Confucian culture of loyalty and hard work",
+      "US aid, the US market and the US security umbrella"
+     ],
+     "answer": 0,
+     "explanation": "The 2025 exam asked the mirror image: liberal theory → the market mechanism. Learn all four explanations as a set.",
+     "source": "2025 Q1 · lecture 003, WB",
+     "notes": [
+      "",
+      "Liberal theory, the 2025 answer (lecture 003)",
+      "Cultural explanation (lecture 003)",
+      "International explanation (lecture 003)"
+     ]
+    },
+    {
+     "q": "Which of the following IS a common feature of the \"East Asian miracle\"?",
+     "choices": [
+      "relatively equal income distribution",
+      "a large gap between the rich and the poor",
+      "slow urbanization and a shrinking city population",
+      "falling productivity in manufacturing"
+     ],
+     "answer": 0,
+     "explanation": "Growth with equity (\"shared growth\"). The 2025 exam asked for the one that is NOT a feature: the large income gap.",
+     "source": "2025 Q2 · WB 2",
+     "notes": [
+      "",
+      "The opposite: the 2025 answer for 'NOT a feature' (WB 2)",
+      "Backwards. Rapid urbanization was a feature",
+      "Backwards. Productivity rose"
+     ]
+    },
+    {
+     "q": "According to Chalmers Johnson, why did Japanese bureaucrats become so powerful after WWII?",
+     "choices": [
+      "SCAP's reforms purged rivals but left the bureaucracy in place",
+      "the new constitution gave the ministries the power to pass laws",
+      "Japan's economic success came first, and power followed it",
+      "democratization moved power from the Diet to the ministries"
+     ],
+     "answer": 0,
+     "explanation": "The occupation governed indirectly through the ministries, so the bureaucracy survived the purges stronger than before. The Diet still makes the laws.",
+     "source": "2025 Q3 · lecture 003, V 101",
+     "notes": [
+      "",
+      "Made up. The Diet makes laws; bureaucrats draft them (lecture 003)",
+      "Backwards: the 2025 trap. Power came first",
+      "Made up"
+     ]
+    },
+    {
+     "q": "Why was the Fiscal Investment and Loan Program (FILP) called the government's \"second budget\"?",
+     "choices": [
+      "it lent postal savings to key industries off the regular budget",
+      "it was the money left over from the previous year's main budget",
+      "it was paid for by a special tariff on all imported goods",
+      "it was funded by financial aid sent from the United States"
+     ],
+     "answer": 0,
+     "explanation": "The money came from savings in the postal bank (and pension funds), and MOF lent it to strategic industries.",
+     "source": "2025 Q4 · FF-J 97",
+     "notes": [
+      "",
+      "A 2025 distractor. Made up",
+      "A 2025 distractor. Made up",
+      "A 2025 distractor. US aid ended in the early 1950s"
+     ]
+    },
+    {
+     "q": "According to Anchordoguy, why did Japan's software industry fail when its computer industry succeeded?",
+     "choices": [
+      "blanket aid to many weak firms reduced real competition",
+      "the government gave software no support at all",
+      "software was protected by import substitution instead",
+      "there were no foreign competitors in software"
+     ],
+     "answer": 0,
+     "explanation": "Computers: support + competition among a few capable firms. Software: few capable producers, and blanket aid diluted competition. ⚠️ Anchordoguy was a 2024–25 reading; 2026 uses Fasteau & Fletcher, so this question may change.",
+     "source": "2025 Q5 · lecture 004",
+     "notes": [
+      "",
+      "Made up. Software got blanket aid",
+      "Made up",
+      "Backwards. Microsoft and other global leaders dominated"
+     ]
+    },
+    {
+     "q": "What did cross-shareholding do for Japanese firms?",
+     "choices": [
+      "gave them stable shareholders, so managers could plan long-term",
+      "made it easy for foreign investors to buy control",
+      "pushed managers to maximize quarterly profits",
+      "let firms raise most of their money on the stock market"
+     ],
+     "answer": 0,
+     "explanation": "Friendly firms held each other's shares and didn't sell, which blocked takeovers and freed managers to aim at long-term growth.",
+     "source": "2025 Q6 · lecture 005, T 4",
+     "notes": [
+      "",
+      "The opposite: it shielded firms from takeovers (lecture 005)",
+      "The opposite: that's the Western model (lecture 003 table)",
+      "Wrong. Firms relied on main-bank loans"
+     ]
+    },
+    {
+     "q": "What did prewar zaibatsu have that postwar horizontal keiretsu do NOT have?",
+     "choices": [
+      "a family-owned holding company at the top",
+      "a main bank lending to member firms",
+      "a general trading company (sōgō shōsha)",
+      "member firms in many different industries"
+     ],
+     "answer": 0,
+     "explanation": "Holding companies were banned in 1947 (until 1997), so keiretsu are held together by cross-shareholding instead. The 2025 exam asked which is NOT part of a horizontal keiretsu.",
+     "source": "2025 Q7 · T 2, 4",
+     "notes": [
+      "",
+      "Keiretsu have one too: the main bank is at the centre (T 4)",
+      "Keiretsu have one too (T 4)",
+      "Both span many industries"
+     ]
+    },
+    {
+     "q": "Which practice helps explain the cooperative relationship between labor and management in Japan?",
+     "choices": [
+      "enterprise unions formed inside each company",
+      "close ties between government and business",
+      "industry-wide unions that bargain nationally",
+      "laying off workers quickly during recessions"
+     ],
+     "answer": 0,
+     "explanation": "Enterprise unions, lifetime employment and seniority wages all tie workers to one firm. The 2025 trap: government–business ties are real but explain nothing about labor.",
+     "source": "2025 Q8 · lecture 005",
+     "notes": [
+      "",
+      "The 2025 answer for 'NOT a plausible explanation'",
+      "Made up. That's a Western pattern",
+      "Backwards. Firms transferred workers internally"
+     ]
+    },
+    {
+     "q": "Find a TRUE statement about Japanese zaibatsu.",
+     "choices": [
+      "They were family-run groups that the Occupation broke up.",
+      "Most zaibatsu companies were state-owned enterprises.",
+      "None of the former zaibatsu companies still exist today.",
+      "Their structure was completely unlike the Korean chaebol."
+     ],
+     "answer": 0,
+     "explanation": "Family-owned holding company + many firms. The 2025 FALSE statement was \"most zaibatsu companies were state-owned\".",
+     "source": "2025 Q9 · lecture 005",
+     "notes": [
+      "",
+      "False: the 2025 answer",
+      "False. Mitsubishi, Mitsui, Sumitomo firms still exist",
+      "False. The structure was basically the same as chaebol"
+     ]
+    },
+    {
+     "q": "Which of the following WAS one of the big prewar zaibatsu?",
+     "choices": [
+      "Yasuda",
+      "Toyota",
+      "Sony",
+      "Honda"
+     ],
+     "answer": 0,
+     "explanation": "The big four: Mitsui, Mitsubishi, Sumitomo, Yasuda. In 2025, Toyota was the one that was NOT a zaibatsu.",
+     "source": "2025 Q10 · lecture 005",
+     "notes": [
+      "",
+      "The 2025 answer: not a zaibatsu",
+      "A postwar firm",
+      "A postwar firm"
+     ]
+    },
+    {
+     "q": "What was the Rhee Syngman government's exchange-rate policy, and its effect?",
+     "choices": [
+      "it kept the won overvalued, so imports were cheap and exports weak",
+      "it devalued the won to make Korean exports competitive",
+      "it fixed the won to the yen to attract Japanese investment",
+      "it let the won float freely on world currency markets"
+     ],
+     "answer": 0,
+     "explanation": "Rhee's import substitution: tariffs, protection, an overvalued won. Devaluation came under Park, which is why it was the 2025 answer for 'NOT adopted by Rhee'.",
+     "source": "2025 Q11 · lecture 006",
+     "notes": [
+      "",
+      "That's Park's policy (lecture 006)",
+      "Made up",
+      "Made up"
+     ]
+    },
+    {
+     "q": "Under Park Chung-hee, what replaced the weak technocratic authority of the Rhee years?",
+     "choices": [
+      "a strong economic bureaucracy (the Economic Planning Board)",
+      "an independent central bank free of government control",
+      "a National Assembly with real power over the budget",
+      "a planning council run by the chaebol themselves"
+     ],
+     "answer": 0,
+     "explanation": "The 2025 question: the important difference between Rhee and Park was the power of the economic bureaucracy.",
+     "source": "2025 Q12 · lecture 006, FF-K 2–4",
+     "notes": [
+      "",
+      "Made up. Park nationalized the banks",
+      "Made up. Park was authoritarian",
+      "Made up. The state directed the chaebol"
+     ]
+    },
+    {
+     "q": "Find a TRUE statement about Korea's early presidents.",
+     "choices": [
+      "Park took power in a military coup in 1961.",
+      "Rhee Syngman came to power through a military coup.",
+      "Park was responsible for the Jeju April 3 Incident.",
+      "Rhee was eager to make Korea democratic."
+     ],
+     "answer": 0,
+     "explanation": "Park was an army general before he became president, which was the 2025 answer.",
+     "source": "2025 Q13 · lecture 006",
+     "notes": [
+      "",
+      "False. Rhee was a US-backed civilian leader",
+      "False. Jeju (1948) was under Rhee",
+      "False. Rhee was authoritarian"
+     ]
+    },
+    {
+     "q": "How does ownership of Korean chaebol differ from horizontal keiretsu?",
+     "choices": [
+      "chaebol have a ruling family; keiretsu rely on cross-shareholding",
+      "chaebol are owned by the state; keiretsu are owned by one family",
+      "chaebol are owned by foreign banks; keiretsu are owned by the state",
+      "there is no real difference between how the two are owned"
+     ],
+     "answer": 0,
+     "explanation": "The biggest difference is the form of ownership. Chaebol look like the old zaibatsu: one family on top.",
+     "source": "2025 Q14 · lecture 006",
+     "notes": [
+      "",
+      "Both halves wrong. Chaebol were never mostly state-owned",
+      "Made up",
+      "The 2025 distractor"
+     ]
+    },
+    {
+     "q": "Which was true of BOTH Japan and Korea during rapid growth?",
+     "choices": [
+      "the state controlled the banks and steered credit",
+      "democratization came before economic development",
+      "markets were liberalized early in development",
+      "small and medium firms drove most of the growth"
+     ],
+     "answer": 0,
+     "explanation": "Household savings → state-guided banks → priority industries. In Korea, Park nationalized the banks.",
+     "source": "2025 Q15 · lectures 003, 006",
+     "notes": [
+      "",
+      "Backwards. Growth came under authoritarian or one-party rule",
+      "Backwards. Liberalization came late",
+      "That's Taiwan (lecture 007)"
+     ]
+    },
+    {
+     "q": "Which view did President Park Chung-hee hold?",
+     "choices": [
+      "Korea must put economic development ahead of democracy",
+      "import substitution should be expanded and deepened",
+      "the economic bureaucracy should be weakened",
+      "democracy must be secured before economic growth"
+     ],
+     "answer": 0,
+     "explanation": "The core of developmental dictatorship.",
+     "source": "2025 Q16 · lecture 006",
+     "notes": [
+      "",
+      "That's Rhee's policy. Park switched to export promotion",
+      "Backwards. Park strengthened it",
+      "Backwards"
+     ]
+    },
+    {
+     "q": "Which describes Korean labor relations, in contrast to Japan's?",
+     "choices": [
+      "frequent strikes and conflict with management",
+      "enterprise unions with friendly ties to management",
+      "lifetime employment for most regular workers",
+      "a total ban on labor unions at all times"
+     ],
+     "answer": 0,
+     "explanation": "Labor-management relations are where Japan and Korea differ most (the 2025 answer).",
+     "source": "2025 Q17 · lecture 006",
+     "notes": [
+      "",
+      "That's Japan (lecture 005)",
+      "That's Japan (lecture 005)",
+      "Made up"
+     ]
+    },
+    {
+     "q": "Which event is matched with the correct leader?",
+     "choices": [
+      "Gwangju Massacre (1980): Chun Doo-hwan",
+      "Gwangju Massacre (1980): Park Chung-hee",
+      "Jeju April 3 Incident: Park Chung-hee",
+      "1961 military coup: Rhee Syngman"
+     ],
+     "answer": 0,
+     "explanation": "Park was assassinated in 1979. Chun seized power and crushed the Gwangju uprising in May 1980.",
+     "source": "2025 Q18 · lecture 006",
+     "notes": [
+      "",
+      "The 2025 trap: Park was already dead",
+      "Jeju was 1948, under Rhee",
+      "The coup was Park's"
+     ]
+    },
+    {
+     "q": "A Taiwanese firm builds laptops that are sold under a US company's brand. What is this called?",
+     "choices": [
+      "OEM production",
+      "import substitution",
+      "counterfeit production",
+      "outsourcing jobs abroad"
+     ],
+     "answer": 0,
+     "explanation": "OEM = manufacturing other companies' brand products. It let Taiwan's SMEs learn foreign technology.",
+     "source": "2025 Q19 · lecture 007",
+     "notes": [
+      "",
+      "Made up here: ISI is about replacing imports",
+      "A 2025 distractor",
+      "The 2025 trap: that's the reverse direction"
+     ]
+    },
+    {
+     "q": "Which was NOT a reason for the KMT's lack of enthusiasm for developing Taiwan's economy in the 1950s?",
+     "choices": [
+      "Taiwan was receiving no foreign aid at all",
+      "it was busy with a military buildup",
+      "it saw its stay in Taiwan as temporary",
+      "huge US aid was already arriving"
+     ],
+     "answer": 0,
+     "explanation": "All three real reasons were the 2025 answer (\"all of the above\"). US aid was 30–40% of imports.",
+     "source": "2025 Q20 · lecture 007",
+     "notes": [
+      "",
+      "A real reason (2025 Q20)",
+      "A real reason (2025 Q20)",
+      "A real reason (2025 Q20)"
+     ]
+    },
+    {
+     "q": "Which correctly describes Taiwan's \"triangular trade\"?",
+     "choices": [
+      "parts and technology from Japan → assembly by Taiwanese SMEs → export to the US",
+      "parts from the US → assembly by Taiwanese SOEs → export to Japan",
+      "investment in mainland China → assembly in Hong Kong → export to Japan",
+      "parts from Korean chaebol → assembly in Taiwan → export to Europe"
+     ],
+     "answer": 0,
+     "explanation": "Investment in mainland China was the 2025 answer for 'NOT a component'.",
+     "source": "2025 Q21 · lecture 007",
+     "notes": [
+      "",
+      "Directions reversed",
+      "Made up: the 2025 distractor",
+      "Made up"
+     ]
+    },
+    {
+     "q": "Find a FALSE statement about Taiwan's economy.",
+     "choices": [
+      "SOEs, not SMEs, were the main driving force of growth.",
+      "Unlike Japan and Korea, Taiwan did not build a full-set economy until recently.",
+      "Small firms dominate, and the labor market is flexible.",
+      "Many SOEs inherited from Japanese rule were later privatized."
+     ],
+     "answer": 0,
+     "explanation": "Taiwan was SME-driven. The 2025 TRUE statement was the full-set economy one.",
+     "source": "2025 Q22 · lecture 007",
+     "notes": [
+      "",
+      "True: the 2025 answer",
+      "True (lecture 007)",
+      "True: the number of SOEs has fallen (lecture 007)"
+     ]
+    },
+    {
+     "q": "In which aspect are the political economies of Korea and Taiwan most DIFFERENT?",
+     "choices": [
+      "firm size: big chaebol vs small and medium firms",
+      "the government's strong role in economic growth",
+      "authoritarian rule during rapid growth",
+      "starting with import substitution in the 1950s"
+     ],
+     "answer": 0,
+     "explanation": "The 2025 exam asked the reverse ('most similar'). The answer there: the governments' role in growth. The grader's note: Taiwan also used import substitution.",
+     "source": "2025 Q23 · lectures 006, 007",
+     "notes": [
+      "",
+      "Similar: the 2025 answer",
+      "Similar: both authoritarian",
+      "Similar. 2025 grader: 'Taiwan also employed import substitution'"
+     ]
+    },
+    {
+     "q": "Find a TRUE statement.",
+     "choices": [
+      "Japanese firms relied mainly on bank loans from their main bank.",
+      "Korean chaebol were mostly owned and managed by the government.",
+      "SMEs in Taiwan were heavily protected by the state in the 1950s–70s.",
+      "SMEs contribute more to GDP in Korea than in Japan and Taiwan."
+     ],
+     "answer": 0,
+     "explanation": "The 2025 TRUE statement was the reverse of the last option: SMEs' contribution to GDP is smaller in Korea.",
+     "source": "2025 Q24 · lectures 005–007",
+     "notes": [
+      "",
+      "False (2025 Q24): family-owned",
+      "False (2025 Q24): limited state help",
+      "Reversed. Korea's share is the smallest"
+     ]
+    },
+    {
+     "q": "Which leader is the textbook example of a \"developmental dictatorship\"?",
+     "choices": [
+      "Park Chung-hee",
+      "Rhee Syngman",
+      "Kim Dae-jung",
+      "Roh Tae-woo"
+     ],
+     "answer": 0,
+     "explanation": "Developmental dictatorship = an authoritarian regime that prioritizes economic growth (the 2025 answer).",
+     "source": "2025 Q25 · lecture 006",
+     "notes": [
+      "",
+      "Authoritarian, but growth stagnated under ISI",
+      "A democratic president (1998–2003)",
+      "Elected in 1987, during democratization"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "blank",
+   "title": "II. Fill in the blanks",
+   "instruction": "Type the missing word(s)",
+   "items": [
+    {
+     "q": "South Korea, Taiwan, Hong Kong and Singapore used to be called the \"Four ( )\" of Asia.",
+     "accept": [
+      "Tigers",
+      "Tiger",
+      "Dragons"
+     ],
+     "answer": "Tigers",
+     "source": "2025 blank 1 · WB 1"
+    },
+    {
+     "q": "Korea's trade-promotion agency, modelled on Japan's JETRO, is called ( ).",
+     "accept": [
+      "KOTRA"
+     ],
+     "answer": "KOTRA",
+     "source": "2025 blank 2 · lecture 006"
+    },
+    {
+     "q": "In March 2014, Taiwanese students occupied the Legislative Yuan for about three weeks to oppose a trade deal with China: the ( ) Movement.",
+     "accept": [
+      "Sunflower",
+      "Sunflower Student"
+     ],
+     "answer": "Sunflower",
+     "source": "2025 blank 3 · lecture 007"
+    },
+    {
+     "q": "When development in one sector produces positive outcomes in other sectors, these are called ( ) effects.",
+     "accept": [
+      "spillover",
+      "spill-over",
+      "spill over"
+     ],
+     "answer": "spillover",
+     "source": "2025 blank 4 · lecture 004"
+    },
+    {
+     "q": "Name one Korean chaebol group.",
+     "accept": [
+      "Samsung",
+      "Hyundai",
+      "LG",
+      "Lucky",
+      "Lucky-Goldstar",
+      "SK",
+      "Daewoo",
+      "Hanjin",
+      "Hyosung",
+      "SsangYong",
+      "Lotte"
+     ],
+     "answer": "Samsung",
+     "source": "2025 blank 5 · FF-K 6"
+    },
+    {
+     "q": "( ) unions are formed inside each company in Japan and tend to be friendly with management.",
+     "accept": [
+      "enterprise",
+      "company",
+      "enterprise-based"
+     ],
+     "answer": "enterprise",
+     "source": "2025 blank 6 · lecture 005"
+    },
+    {
+     "q": "MITI's full name: the Ministry of ( ) ( ) and ( ).",
+     "accept": [
+      "International Trade Industry",
+      "International Trade and Industry"
+     ],
+     "answer": "International Trade Industry",
+     "source": "2025 blank 7 · lecture 003"
+    },
+    {
+     "q": "In recessions, the government used industrial adjustment policy to stop firms from engaging in ( ) competition (katō kyōsō).",
+     "accept": [
+      "excessive",
+      "excess"
+     ],
+     "answer": "excessive",
+     "source": "2025 blank 8 · lecture 004"
+    },
+    {
+     "q": "The re-employment of retired bureaucrats in private companies is called ( ).",
+     "accept": [
+      "amakudari"
+     ],
+     "answer": "amakudari",
+     "source": "2025 blank 9 · lecture 003, V 108"
+    },
+    {
+     "q": "Bureaucrats impose rules or orders without passing laws through the Diet by using administrative ( ) (gyōsei shidō).",
+     "accept": [
+      "guidance"
+     ],
+     "answer": "guidance",
+     "source": "2025 blank 10 · lecture 003"
+    }
+   ]
+  }
+ ]
+}
